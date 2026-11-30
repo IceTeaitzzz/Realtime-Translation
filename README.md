@@ -11,7 +11,7 @@
 
 ## 下载与运行
 
-在 [v1.0.0 Release 页面](https://github.com/IceTeaitz711/Realtime-Translation/releases/tag/v1.0.0) 下载 `Realtime-Translation-v1.0.0-Windows-x64.zip` 和 `SHA256SUMS.txt`。完整解压到桌面或其他可写目录，保留 `实时翻译` 根目录及其所有子目录；不要在 ZIP 内直接运行，也不要只复制两个 EXE。
+在 [v1.0.0 Release 页面](https://github.com/HooX1itz/Realtime-Translation/releases/tag/v1.0.0) 下载 `Realtime-Translation-v1.0.0-Windows-x64.zip` 和 `SHA256SUMS.txt`。完整解压到桌面或其他可写目录，保留 `实时翻译` 根目录及其所有子目录；不要在 ZIP 内直接运行，也不要只复制两个 EXE。
 
 首次建议双击 `一键适配.exe`，检查本机 CPU、音频环境和运行库并配置参数，然后双击 `实时翻译.exe`，播放电脑声音，点击“开始监听”。若主程序启动失败，可用一键适配工具重新检测、恢复上一份有效配置、查看日志并启动主程序。它不能恢复被删除的 Python、模型或运行库文件。
 
@@ -25,6 +25,7 @@
 
 下载前请阅读 [第三方组件及版权说明](THIRD_PARTY_NOTICES.md) 和 [第三方专有运行库终端用户条款](PROPRIETARY_RUNTIMES_TERMS.md)。解压、复制或使用软件即表示接受该条款；不同意请勿使用。第三方 LGPL 组件的对应源码及替换说明随 ZIP 提供。本仓库没有对项目自有源码授予开源许可证。
 
-问题请在本仓库 [Issues](https://github.com/IceTeaitz711/Realtime-Translation/issues) 反馈。分享诊断日志前请检查其中可能包含的本机路径、硬件信息或识别文本。
+问题请在本仓库 [Issues](https://github.com/HooX1itz/Realtime-Translation/issues) 反馈。分享诊断日志前请检查其中可能包含的本机路径、硬件信息或识别文本。
 
 Use: Windows x64 offline audio transcription and translation, CPU only. See the Chinese instructions above for requirements and terms.
+
